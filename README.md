@@ -1,55 +1,81 @@
-# gr-readme
+<p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
 
-**GitHub README Writing System** — Craft a README that converts visitors to ⭐ stars in <3 seconds.
+# GitHub README Writing
 
-Built from [AFFiNE](https://github.com/toeverything/AFFiNE)'s 0→60K star journey, grounded in Claude Code official docs.
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-readme)
 
-## Install
+**Show the first successful outcome before asking readers to install.** Bring: Existing README, package files, supported features, prerequisites and target reader. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
-```bash
-npx skills add Gingiris-1031/gr-readme
-```
+## When to use it
 
-## What it does
+Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
-- **Tagline engineering** — 6-word formula that hits 3 pain points simultaneously
-- **First-screen law** — Star CTA GIF in the first 3 screens, not buried at the bottom
-- **Section-by-section guide** — Tagline → Hero → Quick Start → Features → Architecture → Claude Code integration
-- **Anti-patterns** — 8 README death modes with fixes
-- **30-item pre-publish checklist** — Including AI-era checks (skill-ready, GEO-ready)
 
-## 🇨🇳 中文版
 
-**GitHub README 写作系统** —— 让访客在 3 秒内决定给你一个 ⭐ 的 README 写法，提炼自 AFFiNE 从 0 到 60K stars 的开源运营实战。
+## Inputs and invocation
 
-安装：
+Bring: Existing README, package files, supported features, prerequisites and target reader.
+
+Requires Node.js/npm, connectivity and a Skills-compatible assistant. Run in a terminal:
 
 ```bash
-npx skills add Gingiris-1031/gr-readme
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-readme
 ```
 
-它能帮你做什么：
+Choose the assistant when prompted. Default scope is this project; `-g` is user-level. `-y` accepts npm download prompts, not all skill choices. Then ask your assistant:
 
-- **Tagline 工程** —— 一条六词公式，同时命中 3 个用户痛点
-- **首屏法则** —— Star CTA 动图放在前 3 屏，而不是埋在文末
-- **逐节写作指南** —— Tagline → Hero → Quick Start → Features → 架构 → Claude Code 集成
-- **反模式清单** —— 8 种常见的 README「死法」及对应修复
-- **发布前 30 项检查表** —— 含 AI 时代专属检查项（skill-ready、GEO-ready）
+```text
+Use gr-readme to rewrite the fictional offline CSV checker README with a first screen, shortest invocation, output and acceptance table. Do not promise cloud features.
+For a real task, replace the teaching inputs with material you may use.
+```
 
-## Part of Gingiris Skills
+Reuse existing context; ask only for gaps that change the decision. Installation is not task completion. If undiscovered, check the assistant, project scope and session loading.
 
-Install all 55+ growth skills at once:
+<details><summary>Browse or try first</summary>
 
 ```bash
-npx skills add Gingiris-1031/gingiris-skills
+npx -y skills add Gingiris-1031/gingiris-skills -l
+npx -y skills use Gingiris-1031/gingiris-skills@gr-readme
 ```
 
-Browse: [gingiris.tools/skills](https://gingiris.tools/skills/) · [HuggingFace](https://huggingface.co/datasets/Gingiris/gr-readme)
+Browsing does not install. Temporary use prints a prompt and may download supporting files to a temporary folder. Give the prompt and inputs to your assistant; supply files separately if a remote assistant cannot read local paths.
 
-## License
+</details>
 
-MIT-0 — free to use, modify, and redistribute. No attribution required.
+## Complete delivery preview
 
----
+This excerpt shows the level of work; open the full case for the complete artifact.
 
-*By Iris (生姜 Iris) · ex-COO @ AFFiNE · More playbooks: [gingiris.tools](https://gingiris.tools) · [ClawHub](https://clawhub.ai/gingiris-1031)*
+
+“A powerful, flexible, intelligent data-quality platform that transforms your workflow.” The reader learns neither input nor output.
+
+
+[Complete inputs, output and reasoning](examples/worked-example.md) · [Website case](https://tools.gingiris.com/skills/examples/gr-readme/)
+
+## Case and reasoning
+
+All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations. The case separates supported conclusions, unknowns and proposed next actions. Reuse the method, not the invented history as your own result.
+
+## Acceptance criteria
+
+- First screen explains purpose, input and output; install differs from execution; fictional software is not a bundled capability; claims stay bounded.
+- New facts map to sources; unknown is not zero and a proposal is not a completed action.
+- Deliver readable copy or an actionable table; label excerpts, plans and live execution separately.
+- Report actual external-tool access; complete independent work when credentials are unavailable.
+- Publication, outreach and account writes follow authorization and require separate readback.
+
+## Practical questions
+
+**Does installation run the work?** No. It supplies instructions and references; provide a task and inputs to your assistant.
+
+**Can I use the case directly?** For practice, yes. Do not present invented people, counts or experiences as real outcomes.
+
+**Does this guarantee rankings, citations or growth?** No. Complete documentation and working tools are prerequisites, not measured outcomes.
+
+## Package and related resources
+
+[SKILL.md](SKILL.md) · [Complete case](examples/worked-example.md)
+
+[Case library and progress](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [Citation and GEO definitions](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
+
+If useful, [star the repository](https://github.com/Gingiris-1031/gingiris-skills) or file specific feedback. [Gingiris](https://gingiris.com) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

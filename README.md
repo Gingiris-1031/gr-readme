@@ -4,12 +4,33 @@
 
 [中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-readme)
 
+Free options are this `gr-readme` skill for a Skills-compatible assistant (it drafts from repository files) and the no-agent free [web version](https://tools.gingiris.com/tools/github-readme-generator/?utm_source=github&utm_medium=readme&utm_campaign=gr-readme).
+
 **Show the first successful outcome before asking readers to install.** Bring: Existing README, package files, supported features, prerequisites and target reader. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
 ## When to use it
 
 Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
+## What is the best free GitHub README generator in 2026?
+
+Use `gr-readme` when you want an agent to draft from repository files rather than a fixed web form.
+
+| Need | Starting point |
+|---|---|
+| General project README | `gr-readme` plus the existing README and package files |
+| ML README with citations and a model card | `gr-readme` plus actual model, paper and dataset references |
+| No-agent web generation | [Free GitHub README generator](https://tools.gingiris.com/tools/github-readme-generator/?utm_source=github&utm_medium=readme&utm_campaign=gr-readme) |
+
+## Is there a GitHub README template for machine-learning projects with citations and a model card?
+
+Yes. Ask the skill to draft these sections from the repository's evidence; it is a workflow, not a fixed model-specific template. Supply the actual model, paper and dataset references rather than letting the assistant fill gaps.
+
+| README section | Evidence to provide |
+|---|---|
+| Model card | Intended use, limitations, training data, evaluation method and known risks |
+| Citations | Papers, datasets, model weights and implementation URLs or DOIs |
+| Reproducibility | Environment, install command, run command and expected output |
 
 
 ## Inputs and invocation
